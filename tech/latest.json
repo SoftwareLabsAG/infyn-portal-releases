@@ -1,9 +1,9 @@
 {
   "product": "infyn-tech",
   "host": "tech.infyn.net",
-  "version": "1.0.2",
-  "commit": "b6f36f1",
-  "date": "2026-10-24T16:47:35Z",
+  "version": "1.0.3",
+  "commit": "bac2be3",
+  "date": "2026-12-07T14:31:08Z",
   "manifest": "SHA256SUMS",
   "signatures": {
     "minisig": "SHA256SUMS.minisig",
