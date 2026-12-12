@@ -1,9 +1,9 @@
 {
   "product": "infyn-portal",
   "host": "infyn.net",
-  "version": "1.17.0",
-  "commit": "7902f7a",
-  "date": "2026-12-12T20:55:13Z",
+  "version": "1.18.0",
+  "commit": "7cf4178",
+  "date": "2026-12-12T21:04:10Z",
   "manifest": "SHA256SUMS",
   "signatures": {
     "minisig": "SHA256SUMS.minisig",
