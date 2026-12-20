@@ -1,9 +1,9 @@
 {
   "product": "infyn-portal",
   "host": "infyn.net",
-  "version": "1.18.0",
-  "commit": "7cf4178",
-  "date": "2026-12-12T21:04:10Z",
+  "version": "1.24.1",
+  "commit": "dc63794",
+  "date": "2026-12-20T00:45:29Z",
   "manifest": "SHA256SUMS",
   "signatures": {
     "minisig": "SHA256SUMS.minisig",
@@ -36,6 +36,7 @@
     "img/og-infyn.png",
     "js/cookie-notice.js",
     "js/i18n.js",
+    "js/site-code.js",
     "js/site-menu.js",
     "js/wallet-link-evm.js",
     "js/wallet-link.js",
